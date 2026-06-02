@@ -52,13 +52,7 @@
 
 
 
-## `> stats --github`
 
-<div align="center">
-
-![GitHub Streak](https://streak-stats.demolab.com?user=roshanbhatt420&theme=radical&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff)
-
-</div>
 
 ---
 ## `> interests --list`
