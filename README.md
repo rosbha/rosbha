@@ -11,12 +11,6 @@
 
 ### *Teaching computers to be smarter than me  and YOU also.*
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-roshanbhatta605.com.np-0a0a0a?style=for-the-badge&labelColor=0a0a0a)](https://www.roshanbhatta605.com.np)
-[![GitHub](https://img.shields.io/badge/GitHub-roshanbhatt420-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/roshanbhatt420)
-[![Medium](https://img.shields.io/badge/Medium-@roshanbhatta605-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@roshanbhatta605)
-[![Twitter/X](https://img.shields.io/badge/X-@RoshanBhatta31-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RoshanBhatta31)
-[![Email](https://img.shields.io/badge/Email-roshanbhatta605@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:roshanbhatta605@gmail.com)
-
 </div>
 
 
