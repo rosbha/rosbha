@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,django,docker,aws,git,grafana,prometheus&theme=dark" height="48" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,fastapi,django,mysql,postgresql,docker,aws,git,grafana,prometheus&theme=dark" height="48" />
   <br><br>
   <img src="https://cdn.simpleicons.org/numpy/4DABCF" height="40" alt="NumPy" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/pandas/E70488" height="40" alt="Pandas" />&nbsp;&nbsp;
@@ -29,3 +29,4 @@
 <p align="center">
   <sub><b>Strive for progress, not perfection.</b></sub>
 </p>
+add the sql 
