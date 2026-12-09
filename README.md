@@ -26,7 +26,4 @@
   <a href="https://roshanbhatta605.com.np" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=chrome" height="32" /></a>
 </p>
 
-<p align="center">
-  <sub><b>Strive for progress, not perfection.</b></sub>
-</p>
- 
+
