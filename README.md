@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Mathematics · Machine Learning · Deep Learning ·  AI · NLP · Research <br>
+  Mathematics · Machine Learning · Deep Learning ·  AI · LLM · Research <br>
   Studying at Pokhara University, Nepal 🇳🇵
 </p>
 
