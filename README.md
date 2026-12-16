@@ -25,5 +25,6 @@
   <a href="https://www.instagram.com/_roshan_bhatta/" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=instagram" height="32" /></a>&nbsp;
   <a href="https://roshanbhatta605.com.np" target="_blank" rel="noopener noreferrer"><img src="https://skillicons.dev/icons?i=chrome" height="32" /></a>
 </p>
-
-
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=rosbha&theme=default" alt="GitHub Streak" />
+</p>
